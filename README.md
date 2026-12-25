@@ -10,6 +10,7 @@ I build data-intensive systems, backend services, and developer tools. My experi
 
 | Project | Engineering focus | Technologies |
 | :--- | :--- | :--- |
+| [AgentForge](https://github.com/bayush114/agentforge) | Local coding agent with reviewed patches, sandboxed tests and bounded retries | Python, MLX, Qwen2.5-Coder, Git |
 | [Next Set](https://github.com/bayush114/next-set) | Offline-first workout logging, authenticated sync, retry-safe writes | TypeScript, React, Cloudflare Workers, D1, IndexedDB |
 | [Job Compass](https://github.com/bayush114/job-compass) | Application tracking, explainable ranking and imports from Greenhouse, Lever and Ashby | Python, FastAPI, PostgreSQL, React |
 | [Hierarchical Federated Learning](https://github.com/bayush114/EE364D) | Distributed model training, communication scheduling and experiment visualization | Python, PyTorch, Flower, Flask, React |
