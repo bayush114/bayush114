@@ -11,7 +11,7 @@ I build data-intensive systems, backend services, and developer tools. My experi
 | Project | Engineering focus | Technologies |
 | :--- | :--- | :--- |
 | [Next Set](https://github.com/bayush114/next-set) | Offline-first workout logging, authenticated sync, retry-safe writes | TypeScript, React, Cloudflare Workers, D1, IndexedDB |
-| [Job Compass](https://github.com/bayush114/next-set/tree/job-compass) | Job-search workflow, explainable ranking and ingestion (in progress; separate branch) | Python, FastAPI, PostgreSQL, React |
+| [Job Compass](https://github.com/bayush114/job-compass) | Application tracking, explainable ranking and imports from Greenhouse, Lever and Ashby | Python, FastAPI, PostgreSQL, React |
 | [Hierarchical Federated Learning](https://github.com/bayush114/EE364D) | Distributed model training, communication scheduling and experiment visualization | Python, PyTorch, Flower, Flask, React |
 | [Caltech SURF](https://github.com/bayush114/Caltech_SURF_2023) | Computer vision and experimental sediment particle analysis | Python, YOLOv4, image processing |
 | [Flaky Test Research](https://github.com/bayush114/ECE-382V) | Empirical software reliability research and classification of non-order-dependent failures | Java, testing, research |
